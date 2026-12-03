@@ -5,3 +5,6 @@
 - It reads live temperature off of the pico.
 - It outputs the temperature to the screen.
 - Visual scrolling effect that shows the message.
+
+group members -
+Mihai, Romeo, Ben, Kessiena
